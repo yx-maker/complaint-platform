@@ -1,0 +1,97 @@
+# ==================== 环境变量 ====================
+.env
+.env.local
+.env.*.local
+
+# ==================== Python ====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+*.manifest
+*.spec
+pip-log.txt
+pip-delete-this-directory.txt
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+*.log
+
+# ==================== Node.js ====================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+dist/
+dist-ssr/
+*.local
+.vite/
+
+# ==================== IDE ====================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ==================== Docker ====================
+docker-compose.override.yml
+
+# ==================== 数据库 ====================
+*.sql
+*.sqlite3
+
+# ==================== 上传文件 ====================
+uploads/
+tmp/
+
+# ==================== 日志 ====================
+logs/
+*.log
+
+# ==================== 测试 ====================
+.coverage
+htmlcov/
+.pytest_cache/
+
+# ==================== 系统文件 ====================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==================== 测试截图 ====================
+*.png
+test_*.py
+moderation_*_report.json
+.claude-flow/
+complaint-platform/
