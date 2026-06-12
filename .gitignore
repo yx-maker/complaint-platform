@@ -95,3 +95,15 @@ test_*.py
 moderation_*_report.json
 .claude-flow/
 complaint-platform/
+
+# ==================== 虚拟环境 ====================
+.venv/
+venv/
+env/
+
+# ==================== 数据库文件 ====================
+*.db
+*.sqlite
+
+# ==================== 测试 PDF ====================
+test_export.pdf
