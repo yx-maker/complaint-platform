@@ -155,6 +155,15 @@ docker-compose -f docker-compose.prod.yml up -d
 | JWT_SECRET_KEY | JWT密钥 | change-me |
 | XIAOMI_API_KEY | 小米AI API密钥 | - |
 
+<img width="2556" height="1464" alt="image" src="https://github.com/user-attachments/assets/69c3bb60-ec1d-4827-88e4-48ef59dedcab" />
+<img width="2557" height="1475" alt="image" src="https://github.com/user-attachments/assets/a70b3396-0c26-4586-9f67-bc54345750cb" />
+AI建议生成需自行配置LLM
+<img width="2559" height="1477" alt="image" src="https://github.com/user-attachments/assets/700004d9-7712-4b7c-8ae4-4ac919138ca3" />
+内置审核系统
+<img width="2541" height="1405" alt="image" src="https://github.com/user-attachments/assets/888b0650-8f05-4225-81c5-6539cd72d875" />
+支持导出诉求建议书
+<img width="2559" height="1465" alt="image" src="https://github.com/user-attachments/assets/0eaa1d1c-5d2a-4236-81cd-9dc8678f7eed" />
+
 ## 🤝 贡献
 
 欢迎提交Issue和Pull Request！
